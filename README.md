@@ -1,2 +1,2 @@
-# Curr-culo-
+# Curriculo-
 Curriculo acadêmico e profissional
